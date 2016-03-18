@@ -1,2 +1,4 @@
 Welcome to the dynamo wiki!
-[New features and bugs](../issues)
+
+Check the [New features and bugs](../issues).
+Here is [How to contribute](/How+to+contribute).
