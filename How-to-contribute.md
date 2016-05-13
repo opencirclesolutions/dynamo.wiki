@@ -9,3 +9,5 @@ You are very welcome to contribute. Let's explain the process first.
 This follows the process defined in this [guide](https://guides.github.com/activities/contributing-to-open-source/).
 
 We also maintain a CheckStyle Configuration and a FindBugs configuration in the Maven Build. You might wan't to check the dynamo-qa folder for this.
+
+Interested in contributing? Send us an [e-mail](mailto:info@dynamoframework.nl).
